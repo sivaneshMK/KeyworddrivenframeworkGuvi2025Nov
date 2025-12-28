@@ -1,0 +1,6 @@
+test_name,step_no,keyword,locator,value
+test_user_can_search_product,,open_browser,,
+test_user_can_search_product,,launch_url,,https://www.flipkart.com/
+test_user_can_search_product,,enter_text,//input[@name='q'],cow dung cake
+test_user_can_search_product,,click,(//form[@action='/search']//a//span[text()='cow dung cake'])[1],
+test_user_can_search_product,,verify_text,"//span[contains(text(),'Showing')]/span",cow dung cake
